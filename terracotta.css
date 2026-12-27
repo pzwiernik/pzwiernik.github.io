@@ -336,38 +336,109 @@ nav a[aria-current] {
   font-variant-numeric: tabular-nums;
 }
 
-.publications .row {
-  grid-template-columns: 5em 1fr;
-  font-size: 15px;
-  line-height: 1.55;
-  padding: 13px 0;
+.publications, .activities {
+  max-width: 960px;
 }
 
-.publications .row + .row {
-  border-top: 1px solid #e8dfd3;
+.key {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 18px;
+  margin: 20px 0 24px;
+  font-size: 14px;
+}
+
+.key span, .versions {
+  display: inline-flex;
+  align-items: center;
+}
+
+.key img {
+  width: 16px;
+  margin-right: 5px;
+}
+
+.papers {
+  display: grid;
+  grid-template-columns: 72px 1fr;
+  border-top: 1px solid var(--line);
+  padding: 8px 0;
+}
+
+.papers h2 {
+  margin: 8px 0 0;
+  color: var(--accent);
+  font: normal 20px/1.3 Georgia, serif;
+}
+
+.papers ul, .activities ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.papers li, .activities li {
+  display: grid;
+  align-items: start;
+  gap: 14px;
+  margin: 0;
+  padding: 8px 0;
+  font-size: 15px;
+  line-height: 1.45;
+}
+
+.papers li {
+  grid-template-columns: 1fr 90px;
 }
 
 .paper {
-  font: 21px/1.26 Georgia, serif;
-  letter-spacing: -0.016em;
-  margin-bottom: 4px;
+  display: block;
+  font: 17px/1.28 Georgia, serif;
+  margin-bottom: 2px;
 }
 
-.paper a {
-  color: var(--ink);
-  text-decoration: underline;
-  text-decoration-color: var(--line);
+.versions {
+  justify-content: flex-end;
+  gap: 2px;
 }
 
-.paper a:hover {
-  text-decoration: underline;
+.versions a {
+  display: grid;
+  place-items: center;
+  width: 28px;
+  height: 32px;
+  border-radius: 4px;
+}
+
+.versions a:hover, .versions a:focus-visible {
+  background: #f0e2d5;
+}
+
+.activities li {
+  grid-template-columns: 116px 1fr;
+  font-size: 16px;
+}
+
+.seminars p {
+  margin: 5px 0;
+  font-size: 16px;
+}
+
+.activities summary {
+  font-size: 25px;
+}
+
+.date {
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+
+.role {
   color: var(--accent);
+  margin-right: 0.45em;
+  font-size: 15px;
 }
 
-.publications b {
-  font-weight: 500;
-  color: var(--accent);
-}
 
 details {
   border-top: 1px solid var(--line);
@@ -614,13 +685,33 @@ pre {
     padding-top: 19px;
   }
 
-  .row, .publications .row {
+  .row {
     grid-template-columns: 1fr;
     gap: 3px;
   }
 
-  .paper {
-    font-size: 20px;
+  .papers, .papers li, .activities li {
+    display: block;
+  }
+
+  .papers h2 {
+    margin: 6px 0;
+  }
+
+  .versions {
+    margin: 3px 0 0 -7px;
+    gap: 6px;
+  }
+
+  .versions a {
+    width: 34px;
+    height: 34px;
+  }
+
+  .date {
+    display: block;
+    font-size: 14px;
+    margin-bottom: 2px;
   }
 
   .year {
