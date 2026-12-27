@@ -193,8 +193,8 @@ footer {
 
 .logos img {
   width: auto;
-  height: 50px;
-  max-width: 180px;
+  height: 60px;
+  max-width: 216px;
   object-fit: contain;
 }
 
@@ -354,7 +354,7 @@ nav a[aria-current] {
 }
 
 .key img {
-  width: 16px;
+  width: 19px;
   margin-right: 5px;
 }
 
@@ -395,6 +395,15 @@ nav a[aria-current] {
   display: block;
   font: 17px/1.28 Georgia, serif;
   margin-bottom: 2px;
+}
+
+.papers em {
+  color: var(--accent);
+}
+
+.versions img {
+  width: 21px;
+  height: 21px;
 }
 
 .versions {
@@ -595,8 +604,8 @@ pre {
   }
 
   .logos img {
-    max-width: 116px;
-    height: 29px;
+    max-width: 139px;
+    height: 35px;
   }
 
   .service, .axioms, footer {
